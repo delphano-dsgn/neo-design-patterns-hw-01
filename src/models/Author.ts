@@ -1,3 +1,22 @@
+import { AbstractBook } from './AbstractBook';
+
 export class Author {
-  // TODO
+  private _name: string;
+  private _books: AbstractBook[] = [];
+
+  constructor(name: string) {
+    this._name = name;
+  }
+
+  public get name(): string {
+    return this._name;
+  }
+
+  public get books(): AbstractBook[] {
+    return this._books;
+  }
+
+  public addBook(book: AbstractBook): void {
+    this._books.push(book);
+  }
 }
